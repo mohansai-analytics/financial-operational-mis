@@ -1,5 +1,16 @@
 # Department budgets
 
+## 2025 operating review
+
+[Interactive Excel dashboard](Executive.xlsx) · [Power BI source and DAX tests](Management_PBIP.zip) · [Validation](Dashboard_QA.md) · [Results](Reconciled.csv) · [Defect register](Dashboard_Defects.csv)
+
+Choose a scope in B2 to compare 2025 with 2024. Breakdown compares all groups. The operating data are synthetic. External US benchmarks appear separately in Review.xlsx and on the benchmark report page.
+
+![Executive workbook rendered with LibreOffice](Executive.png)
+
+The revised Power BI source compares Cost INR vs Budget INR by month and shows Gap INR by department. Extract the full archive and open Management/Sales.pbip. The existing PowerBI folder preserves the earlier version. Native desktop testing and PBIX export are pending.
+
+
 In 2026-11, cash balance reached -182,577.70 USD million, compared with -173,277.18 a year earlier. This US benchmark is separate from the synthetic operating case in INR.
 
 ![Excel dashboard](Excel.png)

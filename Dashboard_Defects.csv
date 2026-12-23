@@ -1,0 +1,6 @@
+Project,Severity,Issue,Status,Evidence or remaining test
+Finance,Medium,Year comparison missing from management view,FIXED AND VERIFIED,Executive.xlsx and Reconciled.csv
+Finance,Medium,Repeated trend on operating report pages,FIXED BUT NOT INDEPENDENTLY VERIFIED,Cost INR vs Budget INR source change
+Finance,Medium,Native Excel and M refresh,BLOCKED BY ENVIRONMENT,Excel desktop required
+Finance,High,DAX and visual interaction checks,BLOCKED BY ENVIRONMENT,Power BI Desktop required
+Finance,High,PBIX and native report screenshots,STILL OPEN,Export only after validation
